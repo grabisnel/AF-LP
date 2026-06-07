@@ -217,6 +217,30 @@ footer small {
     color: var(--accent-secondary);
 }
 
+body.tema-escuro {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+}
+
+body.tema-escuro .card-livro {
+    background-color: #1e2e30;
+    color: var(--text-light);
+}
+
+body.tema-escuro .titulo-secao {
+    color: var(--accent-secondary);
+}
+
+body.tema-escuro .form-control {
+    background-color: #1e2e30;
+    color: var(--text-light);
+    border-color: var(--accent-secondary);
+}
+
+body.tema-escuro .social-links a {
+    color: var(--accent-secondary);
+}
+
 @media (max-width: 576px) {
     .chamada-item {
         flex-direction: column;
