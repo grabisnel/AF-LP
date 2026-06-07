@@ -1,6 +1,6 @@
 /* Projeto AF-LP — Livraria Reverie
     Gabriel Nunes Rodrigues — RA: 210201
-    Maria Eduarda Fernandes Filhik — RA: 251318 
+    Maria Eduarda Fernandes Filhik — RA: 251318
 */
 
 :root {
@@ -10,8 +10,8 @@
     --accent-secondary: #92c9b1;
     --text-dark: #0c1618;
     --text-light: #fcf6ed;
-    --font-title: 'Merriweather', serif;
-    --font-body: 'Inter', sans-serif;
+    --font-titulo: 'Merriweather', serif;
+    --font-corpo: 'Inter', sans-serif;
 }
 
 * {
@@ -23,5 +23,154 @@
 body {
     background-color: var(--bg-light);
     color: var(--text-dark);
-    font-family: var(--font-body);
+    font-family: var(--font-corpo);
+}
+
+.navbar {
+    background-color: var(--accent-primary) !important;
+}
+
+.navbar-brand {
+    font-family: var(--font-titulo);
+    font-size: 1.5rem;
+    color : var(--text-light) !important;
+    letter-spacing: 2px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--accent-secondary) !important;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--text-light) !important;
+}
+
+#botao-tema {
+    background-color: transparent;
+    border: 1px solid var(--accent-secondary);
+    color: var(--accent-secondary);
+    padding: 4px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#botao-tema:hover {
+    background-color: var(--accent-secondary);
+    color: var(--accent-primary);
+}
+
+.carrossel-secao .carousel-item img {
+    height: 480px;
+    object-fit: cover;
+}
+
+.titulo-secao {
+    font-family: var(--font-titulo);
+    font-size: 1.5rem;
+    color: var(--accent-primary);
+}
+
+.card-livro {
+    border: none;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: #fff;
+}
+
+.card-livro:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 24px rgba(0, 70, 67, 0.15);
+}
+
+.card-livro .card-img-top {
+    height: 280px;
+    object-fit: cover;
+}
+
+.card-livro .card-title {
+    font-family: var(--font-titulo);
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-secondary);
+    border-color: var(--accent-secondary);
+    color: var(--accent-primary);
+}
+
+.secao-chamada {
+    border-top: 1px solid #e0d8cc;
+}
+
+.chamada-item {
+    display: flex;
+    align-items: center;
+    justify-content : space-between;
+    gap: 1rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid #e0d8cc;
+}
+
+.chamada-item p {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+/*footer*/
+footer {
+    background-color: var(--accent-primary);
+    color: var(--text-light);
+    padding: 1.5rem;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer small {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+#botao-topo {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: var(--accent-primary);
+    color: var(--text-light);
+    border: none;
+    border-radius: 4px;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: background-color 0.2s;
+}
+
+#botao-topo:hover {
+    background-color: var(--accent-secondary);
+    color: var(--accent-primary);
+}
+
+@media (max-width: 576px) {
+    .chamada-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
 }
