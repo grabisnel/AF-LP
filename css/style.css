@@ -126,7 +126,6 @@ body {
     font-size: 1.05rem;
 }
 
-/*footer*/
 footer {
     background-color: var(--accent-primary);
     color: var(--text-light);
@@ -161,6 +160,61 @@ footer small {
 #botao-topo:hover {
     background-color: var(--accent-secondary);
     color: var(--accent-primary);
+}
+
+
+.form-control:focus {
+    border-color: var(--accent-secondary);
+    box-shadow: 0 0 0 0.2rem rgba(146, 201, 177, 0.25);
+}
+
+.feedback-msg {
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 1rem;
+    display: none;
+}
+
+.feedback-msg.sucesso {
+    background-color: #d4edda;
+    color : #03681a;
+    border: 1px solid #c3e6cb;
+}
+
+.feedback-msg.erro {
+    background-color: #f8d7da;
+    color: #750511;
+    border: 1px solid #f5c6cb;
+}
+
+.informacoes-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.informacoes-contato p {
+    margin: 0;
+}
+
+.mapa-container iframe {
+    border-radius: 8px;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-links a {
+    color: var(--accent-primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: var(--accent-secondary);
 }
 
 @media (max-width: 576px) {
